@@ -55,6 +55,6 @@ Git, GitHub, Streamlit, Flask
 ## 📫 Connect with Me
 
 * LinkedIn: https://www.linkedin.com/in/amit-gupta-559418315/
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* Email: [your-email@example.com](mailto:amitgupta226571@gmail.com)
 
 ---
